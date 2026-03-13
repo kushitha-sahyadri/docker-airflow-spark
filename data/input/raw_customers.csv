@@ -1,0 +1,7 @@
+customer_id,name,email,country,spend
+1,Alice,alice@example.com,US,120.5
+2,Bob,,UK,85.0
+3,Charlie,charlie@example.com,,200.0
+3,Charlie,charlie@example.com,,200.0
+4,Denise,denise@example.com,IN,
+5,Evan,,CA,50.0
